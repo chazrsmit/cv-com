@@ -188,6 +188,8 @@ export const extra = {
 
     I've been a volunteer for the socio-cultural space [Espírito Mundo](https://espiritomundo.com/) for several years and have collaborated on the promotion of two specific projets: [When I Finally Wake Up](https://www.youtube.com/watch?v=Xxi7F4BVId4), a pluridisciplinary residency that was organised in collaboration with BOZAR, and Color Green, an art residency funded by Le BIJ that aimed to promote environmentally responsible practices in art-making, and led to a monthly residency show on [Radio Alma](http://www.radioalma.be/#emissions/88).
 
+    I studied video for one year at the Académie des Arts de Molenbeek under André Goldberg and am currently enrolled in the pluridisciplinary class (video, installation, performance) taught by Geoffroy De Volder.
+
     Recently, I've started working as a freelance web designer and developer.
   `,
 };
