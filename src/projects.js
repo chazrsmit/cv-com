@@ -4,7 +4,7 @@ export const projects = [
     id: "novas-frequencias",
     title: "Novas Frequências Festival",
     dates: "October 2025 - January 2026",
-    role: "webmaster and communications assistant",
+    role: "communications associate",
     skills: ["Content creation", "Archiving", "Photography", "International press relations"],
     description: `
       After completing an 8 months-long training course in web development, I undertook an internship funded by the [BIJ](https://www.lebij.be/) in an experimental music [festival](https://www.novasfrequencias.com/2025/) in Rio de Janeiro, where I contributed to the overall promotion of the event.
@@ -16,7 +16,12 @@ export const projects = [
     modals: {
       "additional-info": {
         title: "Key responsibilities",
-        description: `Add your additional project information here.`,
+        description: `• Managed a strategic multichannel editorial calendar for social media, press releases and the website
+                        • Wrote content adapted to each platform and audience: social media, press releases
+                        • Published, administered, and updated the website content on WordPress
+                        • Organised and structured 15 years of visual archives: photos, videos, graphic materials
+                        • Contacted international journalists
+                        • Assisted with the aftermovie production: supported preparation, filming, and visual asset management`,
       },
     },
     images: [
@@ -32,7 +37,7 @@ export const projects = [
     id: "nouveaux-disparus",
     title: "Les Nouveaux Disparus",
     dates: "June 2023 - December 2024",
-    role: "communications officer",
+    role: "communications manager",
     skills: ["social media management", "advertising campaigns", "CMS management", "content creation", "press relations", "SEO strategy"],
     description: `
       I managed the promotion strategy for 4 simultaneous socio-cultural projects while working for this Brussels-based travelling [theater company](https://www.lesnouveauxdisparus.be/), including an EU-funded transnational tour focusing on migration, with sold out shows on Place Debrouckère ([La Nomad House](https://www.lanomadhouse.com/)), and an annual circus festival taking place at Bois de la Cambre ([Théâtres Nomades](https://www.festivaltheatresnomades.be/)).
@@ -42,7 +47,13 @@ export const projects = [
     modals: {
       "additional-info": {
         title: "Key responsibilities",
-        description: `Add your additional project information here.`,
+        description: `• Developed a multi-project communications strategy in collaboration with project managers
+• Managed targeted advertising campaigns (Meta Ads Manager, Google Ads)
+• Administered 4 WordPress websites: content updates, coordination with web developers, user data analysis (Google Analytics, Google Search Console)
+• Designed and distributed newsletters (MailChimp), managed press relations
+• Managed the printing of promotional materials, such as posters, flyers and reports
+• Oversaw poster campaign strategy and local door-to-door outreach for each event
+• Created social media content: copy and visual elements`,
       },
     },
     images: [
@@ -58,10 +69,10 @@ export const projects = [
     id: "batard",
     title: "Bâtard Festival",
     dates: "December 2020 - December 2024",
-    role: "communications officer",
+    role: "communications manager",
     skills: ["social media management", "advertising campaigns", "CMS management", "content creation", "press relations", "SEO strategy"],
     description: `
-      I worked as the communications officer for 5 editions of [Bâtard Festival](https://www.instagram.com/batardbrussels/), a Brussels-based performing arts festival where I built worlds with words to engage and immerse audiences, and worked on all the aspects of the promotional process, in collaboration with our designers and the Beursschouwburg team.
+      I managed the communications strategy for 5 editions of [Bâtard Festival](https://www.instagram.com/batardbrussels/), a Brussels-based performing arts festival where I built worlds with words to engage and immerse audiences, and worked on all the aspects of the promotional process, in collaboration with our designers and the Beursschouwburg team.
 
       [Key responsibilities](modal:additional-info) (+)
     `,
