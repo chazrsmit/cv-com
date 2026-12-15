@@ -182,10 +182,13 @@ export const projects = [
 ];
 
 export const extra = {
-  title: "(extra)",
+  title: "(extra info)",
   description: `
-    Add your additional professional experience,
-    education, skills and personal projects here.
+    I'm one of the co-founders of the non-profit organisation [Attuned](https://www.instagram.com/attuned_collective/) which organises benefit parties in collaboration with local Brussels-based initiatives. One of our frequent collaborators is [Getting the Voice Out](https://www.instagram.com/gettingthevoiceout/), a collective that aims to bring awareness to the resistance of the people held in detention centers in Belgium. Since 2025, I've been responsible for the visual identity of the collective.  
+
+    I've been a volunteer for the socio-cultural space [Espírito Mundo](https://espiritomundo.com/) for several years and have collaborated on the promotion of two specific projets: [When I Finally Wake Up](https://www.youtube.com/watch?v=Xxi7F4BVId4), a pluridisciplinary residency that was organised in collaboration with BOZAR, and Color Green, an art residency funded by Le BIJ that aimed to promote environmentally responsible practices in art-making, and led to a monthly residency show on [Radio Alma](http://www.radioalma.be/#emissions/88).
+
+    Recently, I've started working as a freelance web designer and developer.
   `,
 };
 
