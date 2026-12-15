@@ -5,15 +5,15 @@ export const projects = [
     title: "Novas Frequências Festival",
     dates: "October 2025 - January 2026",
     description: `
-      Add your description of Novas Frequências here.
+      After completing an 8 months-long training course in web development, I took off for Brazil where I undertook an internship funded by the BIJ in an experimental music festival in Rio de Janeiro.
 
       You can also add multiple paragraphs.
 
-      [Additional information](modal:additional-info)
+      [List of tasks performed](modal:additional-info)
     `,
     modals: {
       "additional-info": {
-        title: "Additional information",
+        title: "List of tasks performed",
         description: `Add your additional project information here.`,
       },
     },
@@ -118,7 +118,7 @@ export const extra = {
 
 export const contact = {
   name: "Charlotte Smit",
-  email: "hello@charlottesmit.com",
+  email: "smit-charlotte@outlook.com",
   website: "www.charlottesmit.com",
   instagram: "@char__smit",
 };

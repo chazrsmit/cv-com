@@ -3,7 +3,7 @@ import { createRoot } from "react-dom/client";
 import { projects, extra, contact, about } from "./projects";
 import "./style.css";
 
-// SVG filters: map grayscale tones to orange and off-white.
+
 function Filters() {
   const paper = [250, 248, 243];
   const tones = {
@@ -46,7 +46,7 @@ function Filters() {
   );
 }
 
-// Reusable image component.
+
 function Picture({ image, className = "" }) {
   return (
     <img
@@ -57,7 +57,7 @@ function Picture({ image, className = "" }) {
   );
 }
 
-// Supports bold spans, internal modal links and external Markdown links.
+
 function RichText({ text = "", onModal }) {
   const pattern = /(<span>[\s\S]*?<\/span>|\[[^\]\n]+\]\([^)\n]+\))/g;
   return text.split(pattern).map((part, i) => {
@@ -78,7 +78,7 @@ function RichText({ text = "", onModal }) {
   });
 }
 
-// Floating window, draggable by its header using mouse or touch.
+
 function InfoWindow({ info, onClose }) {
   const panel = useRef(null);
   const closeButton = useRef(null);
@@ -141,7 +141,7 @@ function InfoWindow({ info, onClose }) {
   );
 }
 
-// Project description, selected image and its caption.
+
 function Details({ project, index = 0, onModal, mobile = false }) {
   const [expanded, setExpanded] = useState(null);
   const additional = project.modals?.[expanded];
@@ -169,11 +169,11 @@ function Details({ project, index = 0, onModal, mobile = false }) {
   );
 }
 
-// Contact information.
+
 function Contact() {
   return (
     <footer>
-      <span className="contact-name">{contact.name} <span className="contact-role">○ Communications officer</span></span>
+      <span className="contact-name">{contact.name} ○ <span className="contact-role">Communications officer</span></span>
       <a href={`mailto:${contact.email}`}>{contact.email}</a>
       <a href={`https://${contact.website}`} target="_blank" rel="noopener noreferrer">{contact.website}</a>
       <a href="https://www.instagram.com/char__smit/" target="_blank" rel="noopener noreferrer">
