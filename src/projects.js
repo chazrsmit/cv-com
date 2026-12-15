@@ -132,38 +132,53 @@ export const projects = [
     id: "medeber",
     title: "Medeber Teatro",
     dates: "May 2021 - December 2022",
-    role: "",
-    skills: [],
+    role: "communications officer",
+    skills: ["social media management", "advertising campaigns", "CMS management", "content creation", "blog writing"],
     description: `
-      Add your description here.
+      I collaborated with this Brussels-based theatre company to help them with the promotion of their overall activities as well as on specific socio-cultural projects, including: an EU-funded research project that aimed to use theatre as a tool for teaching langage and inclusivity for migrants ([LiteracyAct](https://www.medeberteatro.org/projets/literacyact/)), or a pluridisciplinary youth project exploring the interconnectedness between urban spaces and personal stories ([URBE](https://www.instagram.com/p/CfwdDoVKbX-/?img_index=1)).
+
+      [Key responsibilities](modal:additional-info) (+)
     `,
+    modals: {
+        "additional-info": {
+            title: "Key responsibilities",
+            description: `• Created social media content: texts or visuals (Canva)
+• Managed WordPress content (WordPress)
+• Created and designed newsletters (MailerLite)
+• Coordinated targeted advertising campaigns (Meta Ads Manager)
+• Designed layouts for press kits and various promotional and institutional documents (InDesign, Canva)
+• Wrote articles for the European project «Migrant Spectators»
+• Contributed to the organisation and promotion of events, supporting communication before and during activities
+• Planned targeted social media advertising campaigns`,
+        },
+        },
     images: [
-      { src: "images/medeber/1.jpg", alt: "" },
-      { src: "images/medeber/2.jpg", alt: "" },
-      { src: "images/medeber/3.jpg", alt: "" },
-      { src: "images/medeber/4.jpg", alt: "" },
-      { src: "images/medeber/5.jpg", alt: "" },
-      { src: "images/medeber/6.jpg", alt: "" },
+      { src: "images/medeber/1.png", alt: "Visual for Poiesis workshop", caption: "Social media visual for the Poiesis theatre workshop" },
+      { src: "images/medeber/2.png", alt: "Visual for the 'Les Voix Errantes' project", caption: "Visual for the 'Les Voix Errantes' project" },
+      { src: "images/medeber/3.png", alt: "Poster for the 'Vie' performance", caption: "POster for the 'Vie' performance @ La Maison Poème" },
+      { src: "images/medeber/4.jpg", alt: "URBE Exhibition 2022", caption: "URBE Exhibition 2022" },
+      { src: "images/medeber/5.jpg", alt: "URBE Exhibition 2022", caption: "URBE Exhibition 2022" },
+      { src: "images/medeber/6.webp", alt: "URBE Exhibition 2021", caption: "URBE Exhibition 2021 @ Communa" },
     ],
   },
-  {
-    id: "botanique",
-    title: "Le Botanique",
-    dates: "February - May 2019",
-    role: "",
-    skills: [],
-    description: `
-      Add your description here.
-    `,
-    images: [
-      { src: "images/botanique/1.jpg", alt: "" },
-      { src: "images/botanique/2.jpg", alt: "" },
-      { src: "images/botanique/3.jpg", alt: "" },
-      { src: "images/botanique/4.jpg", alt: "" },
-      { src: "images/botanique/5.jpg", alt: "" },
-      { src: "images/botanique/6.jpg", alt: "" },
-    ],
-  },
+//   {
+//     id: "botanique",
+//     title: "Le Botanique",
+//     dates: "February - May 2019",
+//     role: "",
+//     skills: [],
+//     description: `
+//       Add your description here.
+//     `,
+//     images: [
+//       { src: "images/botanique/1.jpg", alt: "" },
+//       { src: "images/botanique/2.jpg", alt: "" },
+//       { src: "images/botanique/3.jpg", alt: "" },
+//       { src: "images/botanique/4.jpg", alt: "" },
+//       { src: "images/botanique/5.jpg", alt: "" },
+//       { src: "images/botanique/6.jpg", alt: "" },
+//     ],
+//   },
 ];
 
 export const extra = {

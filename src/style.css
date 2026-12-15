@@ -130,7 +130,8 @@ a:focus-visible {
 .index {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  /* justify-content: space-between; */
+  justify-content: flex-start;
   align-items: flex-start;
   min-height: 0;
   gap: 3px;
@@ -183,7 +184,8 @@ a:focus-visible {
 }
 
 .extra {
-  margin-top: 5px;
+  /* margin-top: 5px; */
+  margin-top: 2dvh;
 }
 
 
