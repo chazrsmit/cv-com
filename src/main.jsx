@@ -154,7 +154,20 @@ function InfoWindow({ info, onClose }) {
       </header>
       <div className="info-window-body">
         <RichText text={info.description} />
-      </div>
+
+        {info.tools?.length > 0 && (
+            <div className="about-tools">
+            {info.tools.map((tool, index) => (
+                <React.Fragment key={index}>
+                {index > 0 && (
+                    <span className="tool-separator"> • </span>
+                )}
+                <span className="tool-item">{tool}</span>
+                </React.Fragment>
+            ))}
+            </div>
+        )}
+        </div>
     </section>
   );
 }

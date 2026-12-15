@@ -201,5 +201,17 @@ export const contact = {
 
 export const about = {
   title: "Charlotte Smit",
-  description: `Add your general information here.`,
+  description: `I have 5 years of experience in communications within the cultural sector, working in the fields of theatre, music and performance. A recent career specialisation led me into the world of coding, following intensive training programmes that gave me the tools to create websites and digital experiences.
+
+  My practice now sits at the intersection of communications, design and technology, with a steadfast interest in projects that carry artistic, cultural or social value.`,
+  tools: [
+    "Adobe Creative Suite",
+    "Figma",
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Meta Ads Manager",
+    "Google Analytics",
+    "Google Search Console",
+  ],
 };

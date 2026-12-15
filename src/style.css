@@ -739,3 +739,22 @@ footer {
   }
 
 }
+
+.about-tools {
+  margin-top: 24px;
+  font: 400 12px/1.6 var(--font);
+  text-transform: lowercase;
+  white-space: normal;
+}
+
+.about-tools .tool-item {
+  color: var(--role-fill);
+  -webkit-text-stroke: 0.55px var(--active-orange);
+  font-weight: 400;
+}
+
+.about-tools .tool-separator {
+  color: var(--ink);
+  -webkit-text-stroke: 0;
+  font-weight: 400;
+}
