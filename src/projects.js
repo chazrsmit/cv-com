@@ -7,9 +7,9 @@ export const projects = [
     role: "webmaster and communications assistant",
     skills: ["Content creation", "Archiving", "Photography", "International press relations"],
     description: `
-      After completing an 8 months-long training course in web development, I undertook an internship funded by the BIJ in an experimental music festival in Rio de Janeiro.
+      After completing an 8 months-long training course in web development, I undertook an internship funded by the BIJ in an experimental music festival in Rio de Janeiro, where I contributed to the overall promotion of the event.
 
-      I contributed to the overall promotion of the festival and assisted with the directing of the aftermovie.
+      I'm currently working on a digital archive around the affective archiving of ephemeral events, sparked by my involvement in the project.
 
       [List of tasks performed](modal:additional-info)
     `,
@@ -32,7 +32,7 @@ export const projects = [
     id: "nouveaux-disparus",
     title: "Les Nouveaux Disparus",
     dates: "June 2023 - December 2024",
-    role: "",
+    role: "communications officer",
     skills: [],
     description: `
       Add your description here.
