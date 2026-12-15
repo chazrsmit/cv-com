@@ -7,15 +7,15 @@ export const projects = [
     role: "webmaster and communications assistant",
     skills: ["Content creation", "Archiving", "Photography", "International press relations"],
     description: `
-      After completing an 8 months-long training course in web development, I undertook an internship funded by the BIJ in an experimental music festival in Rio de Janeiro, where I contributed to the overall promotion of the event.
+      After completing an 8 months-long training course in web development, I undertook an internship funded by the [BIJ](https://www.lebij.be/) in an experimental music [festival](https://www.novasfrequencias.com/2025/) in Rio de Janeiro, where I contributed to the overall promotion of the event.
 
       I'm currently working on a digital archive around the affective archiving of ephemeral events, sparked by my involvement in the project.
 
-      [List of tasks performed](modal:additional-info)
+      [Key responsibilities](modal:additional-info)
     `,
     modals: {
       "additional-info": {
-        title: "List of tasks performed",
+        title: "Key responsibilities",
         description: `Add your additional project information here.`,
       },
     },
@@ -33,17 +33,25 @@ export const projects = [
     title: "Les Nouveaux Disparus",
     dates: "June 2023 - December 2024",
     role: "communications officer",
-    skills: [],
+    skills: ["social media management", "advertising campaigns", "CMS management", "content creation", "press relations", "SEO strategy"],
     description: `
-      Add your description here.
+      I managed the promotion strategy for 4 simultaneous socio-cultural projects while working for this Brussels-based travelling [theater company](https://www.lesnouveauxdisparus.be/), including an EU-funded transnational show focusing on migration ([La Nomad House](https://www.lanomadhouse.com/)) and an annual circus festival taking place at Bois de la Cambre ([Théâtres Nomades](https://www.festivaltheatresnomades.be/)).
+
+      [Key responsibilities](modal:additional-info)
     `,
+    modals: {
+      "additional-info": {
+        title: "Key responsibilities",
+        description: `Add your additional project information here.`,
+      },
+    },
     images: [
+      { src: "images/nouveaux-disparus/3.jpg", alt: "La Nomad House", caption: "La Nomad House on Place Debrouckère, 2024" },
       { src: "images/nouveaux-disparus/1.jpg", alt: "Théâtres Nomades 2023", caption: "Théâtres Nomades 2023 (c) Hyou Diep" },
-      { src: "images/nouveaux-disparus/3.jpg", alt: "", caption: ""},
       { src: "images/nouveaux-disparus/2.jpg", alt: "Théâtres Nomades 2023", caption: "Théâtres Nomades 2023 (c) Hyou Diep"},
-      { src: "images/nouveaux-disparus/4.jpg", alt: "" },
-      { src: "images/nouveaux-disparus/5.jpg", alt: "" },
-      { src: "images/nouveaux-disparus/6.jpg", alt: "" },
+      { src: "images/nouveaux-disparus/4.jpg", alt: "La Nomad House", caption: "La Nomad House in Greece, 2024" },
+      { src: "images/nouveaux-disparus/5.jpeg", alt: "La Maison des Cultures Nomades", caption: "La Maison des Cultures Nomades" },
+      { src: "images/nouveaux-disparus/6.jpg", alt: "Facebook banner for Le Songe", caption: "Event banner for 'Le Songe'" },
     ],
   },
   {

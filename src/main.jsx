@@ -183,14 +183,21 @@ function Details({ project, index = 0, onModal, mobile = false, onNavigate }) {
             const dy = event.changedTouches[0].clientY - y;
             if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.3) onNavigate?.(dx < 0 ? 1 : -1);
           }}>
+            {mobile ? (
             <Picture image={image} className="large" />
+            ) : (
+            <button
+                type="button"
+                className="image-next"
+                aria-label="View next image"
+                onClick={() => onNavigate?.(1)}
+            >
+                <Picture image={image} className="large" />
+            </button>
+            )}
           </div>
           <figcaption className="image-caption">
-            <span>{image.caption || ""}</span>
-            {!mobile && project.images.length > 1 && <div className="image-navigation">
-              <button type="button" aria-label="Previous image" onClick={() => onNavigate?.(-1)}>{"<"}</button>
-              <button type="button" aria-label="Next image" onClick={() => onNavigate?.(1)}>{">"}</button>
-            </div>}
+            {image.caption || ""}
           </figcaption>
         </figure>
       )}

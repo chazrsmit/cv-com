@@ -229,7 +229,13 @@ footer { grid-column: 1/-1; display: flex; justify-content: space-between; gap: 
   .thumbnail.desktop-selected .picture { filter: none; }
 }
 @media (max-width: 767px) {
-  .info-close { flex-basis: 40px; width: 40px; height: 40px; }
-  .info-close::before, .info-close::after { width: 30px; }
-  .image-swipe { touch-action: pan-y; }
+  .image-swipe {
+    touch-action: pan-y;
+  }
+}
+
+.image-next {
+  display: block;
+  width: 100%;
+  cursor: pointer;
 }
