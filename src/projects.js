@@ -11,7 +11,7 @@ export const projects = [
 
       I'm currently working on a digital archive around the affective archiving of ephemeral events, sparked by my involvement in the project.
 
-      [Key responsibilities](modal:additional-info)
+      [Key responsibilities](modal:additional-info) (+)
     `,
     modals: {
       "additional-info": {
@@ -35,9 +35,9 @@ export const projects = [
     role: "communications officer",
     skills: ["social media management", "advertising campaigns", "CMS management", "content creation", "press relations", "SEO strategy"],
     description: `
-      I managed the promotion strategy for 4 simultaneous socio-cultural projects while working for this Brussels-based travelling [theater company](https://www.lesnouveauxdisparus.be/), including an EU-funded transnational show focusing on migration ([La Nomad House](https://www.lanomadhouse.com/)) and an annual circus festival taking place at Bois de la Cambre ([Théâtres Nomades](https://www.festivaltheatresnomades.be/)).
+      I managed the promotion strategy for 4 simultaneous socio-cultural projects while working for this Brussels-based travelling [theater company](https://www.lesnouveauxdisparus.be/), including an EU-funded transnational tour focusing on migration, with sold out shows on Place Debrouckère ([La Nomad House](https://www.lanomadhouse.com/)), and an annual circus festival taking place at Bois de la Cambre ([Théâtres Nomades](https://www.festivaltheatresnomades.be/)).
 
-      [Key responsibilities](modal:additional-info)
+      [Key responsibilities](modal:additional-info) (+)
     `,
     modals: {
       "additional-info": {
