@@ -52,8 +52,9 @@ export const projects = [
 • Administered 4 WordPress websites: content updates, coordination with web developers, user data analysis (Google Analytics, Google Search Console)
 • Designed and distributed newsletters (MailChimp), managed press relations
 • Managed the printing of promotional materials, such as posters, flyers and reports
-• Oversaw poster campaign strategy and local door-to-door outreach for each event
-• Created social media content: copy and visual elements`,
+• Oversaw the poster campaign strategy and local door-to-door outreach for each event
+• Created social media content: copy and visual elements (Photoshop, Illustrator, Canva)
+• Designed official documents and reports (InDesign)`,
       },
     },
     images: [
@@ -79,7 +80,14 @@ export const projects = [
     modals: {
       "additional-info": {
         title: "Key responsibilities",
-        description: `Add your additional project information here.`,
+        description: `• Developed a digital and print promotion strategy for each edition
+• Ran targeted paid social media campaigns (Meta Ads Manager) according to a pre-established budget and promotional calendar
+• Managed WordPress content
+• Monitored the website‘s performance (Google Analytics, Google Search Console)
+• Created social media content: copy and visual elements (Photoshop, After Effects, Canva)
+• Managed email marketing campaigns (CreateSend)
+• Designed and wrote press kits and press releases
+• Oversaw the aftermovie production in partnership with the videographer`,
       },
     },
     images: [
