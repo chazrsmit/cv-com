@@ -211,6 +211,7 @@ export const about = {
     "HTML",
     "CSS",
     "JavaScript",
+    "WordPress",
     "Meta Ads Manager",
     "Google Analytics",
     "Google Search Console",
