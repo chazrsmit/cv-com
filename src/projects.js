@@ -58,16 +58,16 @@ export const projects = [
     id: "batard",
     title: "Bâtard Festival",
     dates: "December 2020 - December 2024",
-    role: "",
-    skills: [],
+    role: "communications officer",
+    skills: ["social media management", "advertising campaigns", "CMS management", "content creation", "press relations", "SEO strategy"],
     description: `
-      Add your description here.
+      I worked as the communications officer for 5 editions of [Bâtard Festival](https://www.instagram.com/batardbrussels/), a Brussels-based performing arts festival where I built worlds with words to engage and immerse audiences, and worked on all the aspects of the promotional process, in collaboration with our designers and the Beursschouwburg team.
     `,
     images: [
-      { src: "images/batard/1.jpg", alt: "" },
-      { src: "images/batard/2.jpg", alt: "" },
-      { src: "images/batard/3.jpg", alt: "" },
-      { src: "images/batard/4.jpg", alt: "" },
+      { src: "images/batard/1.png", alt: "Social media visual for the Dec 2024 closing party", caption: "Social media [video](https://www.instagram.com/p/DCFcYOvtVHe/) I designed for the Dec 2024 closing party" },
+      { src: "images/batard/2.webp", alt: "Social media visual for the April 2023 closing party", caption: "Social media [visual](https://www.instagram.com/batardbrussels/p/Cqx--34Nx9y/) I designed for the April 2023 closing party" },
+      { src: "images/batard/3.webp", alt: "Bâtard Festival 2022", caption: "Bâtard Festival 2022 (c) Alex Cepile" },
+      { src: "images/batard/4.jpg", alt: "Bâtard Festival 2024", caption: "Bâtard Festival 2024 (c) Alex Cepile" },
       { src: "images/batard/5.jpg", alt: "" },
       { src: "images/batard/6.jpg", alt: "" },
     ],

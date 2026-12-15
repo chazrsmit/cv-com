@@ -109,6 +109,24 @@ function InfoWindow({ info, onClose }) {
     };
   }, [onClose]);
 
+    //   Click anywhere to close the modal
+    useEffect(() => {
+    function handleOutsideClick(event) {
+        if (
+        panel.current &&
+        !panel.current.contains(event.target)
+        ) {
+        onClose();
+        }
+    }
+
+    document.addEventListener("pointerdown", handleOutsideClick);
+
+    return () => {
+        document.removeEventListener("pointerdown", handleOutsideClick);
+    };
+    }, [onClose]);
+
   function startDrag(event) {
     if (window.innerWidth < 768 || event.button !== 0 || event.target.closest("button")) return;
     const rect = panel.current.getBoundingClientRect();
@@ -197,7 +215,7 @@ function Details({ project, index = 0, onModal, mobile = false, onNavigate }) {
             )}
           </div>
           <figcaption className="image-caption">
-            {image.caption || ""}
+            <RichText text={image.caption || ""} />
           </figcaption>
         </figure>
       )}
@@ -320,7 +338,7 @@ function App() {
           ))}
 
           <button className={`project-name extra ${open === "extra" ? "is-open" : ""}`} onClick={selectExtra}>
-            (extra)
+            (extra info)
           </button>
 
           {open === "extra" && (
