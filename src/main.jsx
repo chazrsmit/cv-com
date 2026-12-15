@@ -142,16 +142,28 @@ function InfoWindow({ info, onClose }) {
 }
 
 
-function Details({ project, index = 0, onModal, mobile = false }) {
+function Details({ project, index = 0, onModal, mobile = false, onNavigate }) {
   const [expanded, setExpanded] = useState(null);
   const additional = project.modals?.[expanded];
   const image = project.images?.[index];
+  const touchStart = useRef(null);
+  const skills = project.skills || [];
+  const description = project.description?.trim().replace(/^ +/gm, "") || "";
+  const linkIndex = description.search(/\[[^\]\n]+\]\(modal:/);
+  const before = linkIndex < 0 ? description : description.slice(0, linkIndex).trimEnd();
+  const after = linkIndex < 0 ? "" : description.slice(linkIndex);
+  const handleModal = (id, trigger) => mobile ? setExpanded(previous => previous === id ? null : id) : onModal(project, id, trigger);
   return (
     <div className="details">
       <h2>{project.title}</h2>
-      {project.dates && <div className="project-dates">{project.dates}</div>}
+      <div className="project-meta">
+        {project.dates && <div className="project-dates">{project.dates}</div>}
+        {project.role && <span className="contact-role project-role">{project.role}</span>}
+      </div>
       <div className="description">
-        <RichText text={project.description?.trim().replace(/^ +/gm, "")} onModal={(id, trigger) => mobile ? setExpanded(previous => previous === id ? null : id) : onModal(project, id, trigger)} />
+        <RichText text={before} onModal={handleModal} />
+        {skills.length > 0 && <div className="skills-recap">{skills.join(" • ")}</div>}
+        {after && <div className="additional-links"><RichText text={after} onModal={handleModal} /></div>}
       </div>
       {mobile && additional && (
         <section className="inline-info">
@@ -161,8 +173,25 @@ function Details({ project, index = 0, onModal, mobile = false }) {
       )}
       {image && (
         <figure className="project-figure">
-          <Picture image={image} className="large" />
-          {image.caption && <figcaption className="image-caption">{image.caption}</figcaption>}
+          <div className="image-swipe" onTouchStart={event => {
+            if (mobile) touchStart.current = [event.touches[0].clientX, event.touches[0].clientY];
+          }} onTouchCancel={() => { touchStart.current = null; }} onTouchEnd={event => {
+            if (!mobile || !touchStart.current) return;
+            const [x, y] = touchStart.current;
+            touchStart.current = null;
+            const dx = event.changedTouches[0].clientX - x;
+            const dy = event.changedTouches[0].clientY - y;
+            if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.3) onNavigate?.(dx < 0 ? 1 : -1);
+          }}>
+            <Picture image={image} className="large" />
+          </div>
+          <figcaption className="image-caption">
+            <span>{image.caption || ""}</span>
+            {!mobile && project.images.length > 1 && <div className="image-navigation">
+              <button type="button" aria-label="Previous image" onClick={() => onNavigate?.(-1)}>{"<"}</button>
+              <button type="button" aria-label="Next image" onClick={() => onNavigate?.(1)}>{">"}</button>
+            </div>}
+          </figcaption>
         </figure>
       )}
     </div>
@@ -184,7 +213,7 @@ function Contact() {
 }
 
 function App() {
-  const [info, setInfo] = useState(null);
+  const [info, setInfo] = useState(() => ({ ...about, general: true }));
   const triggerRef = useRef(null);
 
   function openInfo(project, id, trigger) {
@@ -213,6 +242,14 @@ function App() {
     setOpen(previous => window.innerWidth < 768 && previous === projectId && (mobileImages[projectId] || 0) === index ? null : projectId);
   }
 
+  function navigate(project, index, direction) {
+    const count = project.images?.length || 0;
+    if (!count) return;
+    const next = (index + direction + count) % count;
+    setSelection({ id: project.id, index: next });
+    setMobileImages(previous => ({ ...previous, [project.id]: next }));
+  }
+
   function toggleProject(projectId) {
     setOpen((previous) => previous === projectId ? null : projectId);
   }
@@ -226,7 +263,7 @@ function App() {
     <>
       <Filters />
       <main className="layout">
-        <button className="about-plus" type="button" aria-label="About Charlotte Smit" onClick={event => {
+        <button ref={element => { if (element && !triggerRef.current) triggerRef.current = element; }} className="about-plus" type="button" aria-label="About Charlotte Smit" onClick={event => {
           triggerRef.current = event.currentTarget;
           setInfo({ ...about, general: true });
         }} />
@@ -241,7 +278,7 @@ function App() {
                   return (
                     <button
                       key={j}
-                      className={`thumbnail ${isHighlighted ? "active" : ""} ${open === project.id && (mobileImages[project.id] || 0) === j ? "mobile-selected" : ""}`}
+                      className={`thumbnail ${isHighlighted ? "active" : ""} ${isSelected ? "desktop-selected" : ""} ${open === project.id && (mobileImages[project.id] || 0) === j ? "mobile-selected" : ""}`}
                       aria-label={`View ${project.title}, image ${j + 1}`}
                       aria-pressed={isSelected}
                       onClick={() => selectImage(project.id, j)}
@@ -269,7 +306,7 @@ function App() {
 
               {open === project.id && (
                 <div className="mobile-details">
-                  <Details mobile onModal={openInfo} project={project} index={mobileImages[project.id] || 0} />
+                  <Details mobile onModal={openInfo} project={project} index={mobileImages[project.id] || 0} onNavigate={direction => navigate(project, mobileImages[project.id] || 0, direction)} />
                 </div>
               )}
             </article>
@@ -287,7 +324,7 @@ function App() {
         </section>
 
         <section className="right" aria-live="polite">
-          <Details onModal={openInfo} project={active} index={selection?.index || 0} />
+          <Details key={active.id} onModal={openInfo} project={active} index={selection?.index || 0} onNavigate={direction => navigate(active, selection?.index || 0, direction)} />
         </section>
 
         <Contact />

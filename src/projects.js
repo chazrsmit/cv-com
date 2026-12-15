@@ -4,10 +4,12 @@ export const projects = [
     id: "novas-frequencias",
     title: "Novas Frequências Festival",
     dates: "October 2025 - January 2026",
+    role: "webmaster and communications assistant",
+    skills: ["Content creation", "Archiving", "Photography", "International press relations"],
     description: `
-      After completing an 8 months-long training course in web development, I took off for Brazil where I undertook an internship funded by the BIJ in an experimental music festival in Rio de Janeiro.
+      After completing an 8 months-long training course in web development, I undertook an internship funded by the BIJ in an experimental music festival in Rio de Janeiro.
 
-      You can also add multiple paragraphs.
+      I contributed to the overall promotion of the festival and assisted with the directing of the aftermovie.
 
       [List of tasks performed](modal:additional-info)
     `,
@@ -30,6 +32,8 @@ export const projects = [
     id: "nouveaux-disparus",
     title: "Les Nouveaux Disparus",
     dates: "June 2023 - December 2024",
+    role: "",
+    skills: [],
     description: `
       Add your description here.
     `,
@@ -46,6 +50,8 @@ export const projects = [
     id: "batard",
     title: "Bâtard Festival",
     dates: "December 2020 - December 2024",
+    role: "",
+    skills: [],
     description: `
       Add your description here.
     `,
@@ -62,6 +68,8 @@ export const projects = [
     id: "nothing-wrong",
     title: "There is Nothing Wrong with People",
     dates: "Mars - June 2023",
+    role: "",
+    skills: [],
     description: `
       Add your description here.
     `,
@@ -78,6 +86,8 @@ export const projects = [
     id: "medeber",
     title: "Medeber Teatro",
     dates: "May 2021 - December 2022",
+    role: "",
+    skills: [],
     description: `
       Add your description here.
     `,
@@ -94,6 +104,8 @@ export const projects = [
     id: "botanique",
     title: "Le Botanique",
     dates: "February - May 2019",
+    role: "",
+    skills: [],
     description: `
       Add your description here.
     `,

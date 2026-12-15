@@ -187,3 +187,49 @@ footer { grid-column: 1/-1; display: flex; justify-content: space-between; gap: 
   .general-window { left: 50% !important; top: 50% !important; transform: translate(-50%, -50%) !important; }
   .info-window-header, .info-window-header:active { cursor: default; touch-action: auto; }
 }
+
+/* Dates, role and compact skills recap */
+.project-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  margin-bottom: 12px;
+}
+.project-dates {
+  margin: 0;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: var(--paper);
+  box-shadow: inset 0 0 7px 2px var(--active-orange);
+  font-size: 13px;
+}
+.project-role { font-size: 12px; }
+.skills-recap {
+  border: 1px solid var(--active-orange);
+  border-radius: 10px;
+  padding: 5px 8px;
+  margin: 12px 0;
+  font: 400 12px/1.35 var(--font);
+  white-space: normal;
+  width: fit-content;
+  max-width: 100%;
+}
+.additional-links { margin-top: 10px; }
+.about-plus { color: var(--active-orange); }
+.image-caption {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+}
+.image-navigation { display: flex; gap: 16px; flex-shrink: 0; }
+.image-navigation button { font: inherit; padding: 3px 4px; }
+@media (min-width: 768px) {
+  .thumbnail.desktop-selected .picture { filter: none; }
+}
+@media (max-width: 767px) {
+  .info-close { flex-basis: 40px; width: 40px; height: 40px; }
+  .info-close::before, .info-close::after { width: 30px; }
+  .image-swipe { touch-action: pan-y; }
+}
