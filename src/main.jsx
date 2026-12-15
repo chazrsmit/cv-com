@@ -227,7 +227,7 @@ function Details({ project, index = 0, onModal, mobile = false, onNavigate }) {
 function Contact() {
   return (
     <footer>
-      <span className="contact-name">{contact.name} ○ <span className="contact-role">Communications officer</span></span>
+      <span className="contact-name">{contact.name} ○ <span className="contact-role">communications officer</span></span>
       <a href={`mailto:${contact.email}`}>{contact.email}</a>
       <a href={`https://${contact.website}`} target="_blank" rel="noopener noreferrer">{contact.website}</a>
       <a href="https://www.instagram.com/char__smit/" target="_blank" rel="noopener noreferrer">

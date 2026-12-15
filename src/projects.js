@@ -103,18 +103,29 @@ export const projects = [
     id: "nothing-wrong",
     title: "There is Nothing Wrong with People",
     dates: "Mars - June 2023",
-    role: "",
-    skills: [],
-    description: `
-      Add your description here.
+    role: "communications officer",
+    skills: ["social media management", "email marketing", "advertising campaigns", "content creation"],
+    description: `I coordinated the promotion of the 'Grief' and 'Joy' editions of this four-part [event series](https://www.instagram.com/tinwwp/) focusing on mental health. It explored the intersection of the arts, the socio-cultural sector and mental health issues through the organisation of panels, performances, concerts, dinners and parties. I collaborated with partner Kaai Theater on the press relations aspects for both events. 
+
+      [Key responsibilities](modal:additional-info) (+)
     `,
+    modals: {
+      "additional-info": {
+        title: "Key responsibilities",
+        description: `•  Created and coordinated promotional content for social media and newsletters (Canva)
+• Wrote and adapted editorial content to present the project's themes, participating artists and activities to different audiences
+• Managed email marketing campaigns (Brevo)
+• Designed and wrote press releases and press kits (InDesign)
+• Planned targeted social media advertising campaigns (Meta Ads Manager)`,
+      },
+    },
     images: [
-      { src: "images/nothing-wrong/1.jpg", alt: "" },
-      { src: "images/nothing-wrong/2.jpg", alt: "" },
-      { src: "images/nothing-wrong/3.jpg", alt: "" },
-      { src: "images/nothing-wrong/4.jpg", alt: "" },
-      { src: "images/nothing-wrong/5.jpg", alt: "" },
-      { src: "images/nothing-wrong/6.jpg", alt: "" },
+      { src: "images/nothing-wrong/1.webp", alt: "Visual for the Grief edition", caption: "Social media visual for the 'Grief' edition (c) Yema Visuals" },
+      { src: "images/nothing-wrong/2.png", alt: "Panel during the Fear edition", caption: "(c) Alex Cepile" },
+      { src: "images/nothing-wrong/3.png", alt: "(c) Alex Cepile", caption: "(c) Alex Cepile" },
+      { src: "images/nothing-wrong/4.webp", alt: "Visual for the Joy edition", caption: "Social media visual for the 'Joy' edition (c) Yema Visuals" },
+      { src: "images/nothing-wrong/5.png", alt: "(c) Alex Cepile", caption: "(c) Alex Cepile" },
+      { src: "images/nothing-wrong/6.png", alt: "Teaser for the closing party (c) Alex Cepile", caption: "(c) Alex Cepile" },
     ],
   },
     {
