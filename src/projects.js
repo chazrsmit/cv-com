@@ -40,7 +40,7 @@ export const projects = [
     role: "communications manager",
     skills: ["social media management", "advertising campaigns", "CMS management", "content creation", "press relations", "SEO strategy"],
     description: `
-      I managed the promotion strategy for 4 simultaneous socio-cultural projects while working for this Brussels-based travelling [theater company](https://www.lesnouveauxdisparus.be/), including an EU-funded transnational tour focusing on migration, with sold out shows on Place Debrouckère ([La Nomad House](https://www.lanomadhouse.com/)), and an annual circus festival taking place at Bois de la Cambre ([Théâtres Nomades](https://www.festivaltheatresnomades.be/)).
+      I managed the promotion strategy for 4 simultaneous socio-cultural projects while working for this Brussels-based travelling [theater company](https://www.lesnouveauxdisparus.be/), including an EU-funded transnational tour focusing on migration — with sold out kick-off shows at Place De Brouckère ([La Nomad House](https://www.lanomadhouse.com/)), and an annual circus festival taking place in Bois de la Cambre ([Théâtres Nomades](https://www.festivaltheatresnomades.be/)).
 
       [Key responsibilities](modal:additional-info) (+)
     `,
