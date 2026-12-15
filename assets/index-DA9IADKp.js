@@ -102,6 +102,8 @@ Error generating stack: `+e.message+`
 
     I've been a volunteer for the socio-cultural space [Espírito Mundo](https://espiritomundo.com/) for several years and have collaborated on the promotion of two specific projets: [When I Finally Wake Up](https://www.youtube.com/watch?v=Xxi7F4BVId4), a pluridisciplinary residency that was organised in collaboration with BOZAR, and Color Green, an art residency funded by Le BIJ that aimed to promote environmentally responsible practices in art-making, and led to a monthly residency show on [Radio Alma](http://www.radioalma.be/#emissions/88).
 
+    I studied video for one year at the Académie des Arts de Molenbeek under André Goldberg and am currently enrolled in the pluridisciplinary class (video, installation, performance) taught by Geoffroy De Volder.
+
     Recently, I've started working as a freelance web designer and developer.
   `},ou={name:"Charlotte Smit",email:"smit-charlotte@outlook.com",website:"www.charlottesmit.com",instagram:"@char__smit"},d0={title:"Charlotte Smit",description:`I have 5 years of experience in communications within the cultural sector, working in the fields of theatre, music and performance. A recent career specialisation led me into the world of coding, following intensive training programmes that gave me the tools to create websites and digital experiences.
 
