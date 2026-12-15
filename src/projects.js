@@ -3,11 +3,20 @@ export const projects = [
   {
     id: "novas-frequencias",
     title: "Novas Frequências Festival",
+    dates: "October 2025 - January 2026",
     description: `
       Add your description of Novas Frequências here.
 
       You can also add multiple paragraphs.
+
+      [Additional information](modal:additional-info)
     `,
+    modals: {
+      "additional-info": {
+        title: "Additional information",
+        description: `Add your additional project information here.`,
+      },
+    },
     images: [
       { src: "images/novas-frequencias/1.png", alt: "Novas Frequencias Festival 1", caption: "Exhibition opening at PUC (c) Charlotte Smit" },
       { src: "images/novas-frequencias/2.png", alt: "Novas Frequencias Festival 2", caption: "Exhibition opening at PUC (c) Charlotte Smit" },
@@ -20,6 +29,7 @@ export const projects = [
   {
     id: "nouveaux-disparus",
     title: "Les Nouveaux Disparus",
+    dates: "June 2023 - December 2024",
     description: `
       Add your description here.
     `,
@@ -35,6 +45,7 @@ export const projects = [
   {
     id: "batard",
     title: "Bâtard Festival",
+    dates: "December 2020 - December 2024",
     description: `
       Add your description here.
     `,
@@ -48,8 +59,25 @@ export const projects = [
     ],
   },
   {
+    id: "nothing-wrong",
+    title: "There is Nothing Wrong with People",
+    dates: "Mars - June 2023",
+    description: `
+      Add your description here.
+    `,
+    images: [
+      { src: "images/nothing-wrong/1.jpg", alt: "" },
+      { src: "images/nothing-wrong/2.jpg", alt: "" },
+      { src: "images/nothing-wrong/3.jpg", alt: "" },
+      { src: "images/nothing-wrong/4.jpg", alt: "" },
+      { src: "images/nothing-wrong/5.jpg", alt: "" },
+      { src: "images/nothing-wrong/6.jpg", alt: "" },
+    ],
+  },
+    {
     id: "medeber",
     title: "Medeber Teatro",
+    dates: "May 2021 - December 2022",
     description: `
       Add your description here.
     `,
@@ -63,23 +91,9 @@ export const projects = [
     ],
   },
   {
-    id: "nothing-wrong",
-    title: "There is Nothing Wrong with People",
-    description: `
-      Add your description here.
-    `,
-    images: [
-      { src: "images/nothing-wrong/1.jpg", alt: "" },
-      { src: "images/nothing-wrong/2.jpg", alt: "" },
-      { src: "images/nothing-wrong/3.jpg", alt: "" },
-      { src: "images/nothing-wrong/4.jpg", alt: "" },
-      { src: "images/nothing-wrong/5.jpg", alt: "" },
-      { src: "images/nothing-wrong/6.jpg", alt: "" },
-    ],
-  },
-  {
     id: "botanique",
     title: "Le Botanique",
+    dates: "February - May 2019",
     description: `
       Add your description here.
     `,
@@ -107,4 +121,9 @@ export const contact = {
   email: "hello@charlottesmit.com",
   website: "www.charlottesmit.com",
   instagram: "@char__smit",
+};
+
+export const about = {
+  title: "Charlotte Smit",
+  description: `Add your general information here.`,
 };

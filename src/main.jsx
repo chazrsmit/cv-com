@@ -1,6 +1,6 @@
-import React, { useState } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import { createRoot } from "react-dom/client";
-import { projects, extra, contact } from "./projects";
+import { projects, extra, contact, about } from "./projects";
 import "./style.css";
 
 // SVG filters: map grayscale tones to orange and off-white.
@@ -57,31 +57,112 @@ function Picture({ image, className = "" }) {
   );
 }
 
-// Project description, selected image and its caption.
-function Details({ project, index = 0 }) {
-  const image = project.images?.[index];
-  const description = project.description || "";
+// Supports bold spans, internal modal links and external Markdown links.
+function RichText({ text = "", onModal }) {
+  const pattern = /(<span>[\s\S]*?<\/span>|\[[^\]\n]+\]\([^)\n]+\))/g;
+  return text.split(pattern).map((part, i) => {
+    if (part.startsWith("<span>")) {
+      return <span key={i}>{part.slice(6, -7)}</span>;
+    }
+    const link = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+    if (link) {
+      const [, label, href] = link;
+      if (href.startsWith("modal:")) {
+        return <button key={i} type="button" className="info-link" onClick={(event) => onModal?.(href.slice(6), event.currentTarget)}>{label}</button>;
+      }
+      if (/^https?:\/\//i.test(href)) {
+        return <a className="description-link" key={i} href={href} target="_blank" rel="noopener noreferrer">{label}</a>;
+      }
+    }
+    return part;
+  });
+}
 
+// Floating window, draggable by its header using mouse or touch.
+function InfoWindow({ info, onClose }) {
+  const panel = useRef(null);
+  const closeButton = useRef(null);
+  const drag = useRef(null);
+  const [position, setPosition] = useState(null);
+
+  function clamp(x, y) {
+    const rect = panel.current.getBoundingClientRect();
+    return {
+      x: Math.max(8, Math.min(x, window.innerWidth - rect.width - 8)),
+      y: Math.max(8, Math.min(y, window.innerHeight - rect.height - 8)),
+    };
+  }
+
+  useEffect(() => {
+    closeButton.current?.focus();
+    function escape(event) {
+      if (event.key === "Escape") onClose();
+    }
+    function resize() {
+      setPosition((previous) => previous ? clamp(previous.x, previous.y) : null);
+    }
+    window.addEventListener("keydown", escape);
+    window.addEventListener("resize", resize);
+    return () => {
+      window.removeEventListener("keydown", escape);
+      window.removeEventListener("resize", resize);
+    };
+  }, [onClose]);
+
+  function startDrag(event) {
+    if (window.innerWidth < 768 || event.button !== 0 || event.target.closest("button")) return;
+    const rect = panel.current.getBoundingClientRect();
+    drag.current = { x: event.clientX - rect.left, y: event.clientY - rect.top };
+    event.currentTarget.setPointerCapture(event.pointerId);
+    setPosition(clamp(rect.left, rect.top));
+  }
+
+  function moveDrag(event) {
+    if (!drag.current) return;
+    setPosition(clamp(event.clientX - drag.current.x, event.clientY - drag.current.y));
+  }
+
+  return (
+    <section
+      ref={panel}
+      className={`info-window ${info.general ? "general-window" : "project-window"}`}
+      role="dialog"
+      aria-labelledby="info-window-title"
+      style={position ? { left: position.x, top: position.y, transform: "none" } : undefined}
+    >
+      <header className="info-window-header" onPointerDown={startDrag} onPointerMove={moveDrag} onPointerUp={() => { drag.current = null; }} onPointerCancel={() => { drag.current = null; }} onLostPointerCapture={() => { drag.current = null; }}>
+        <h2 id="info-window-title">{info.title}</h2>
+        <button ref={closeButton} type="button" className="info-close" aria-label="Close additional information" onClick={onClose} />
+      </header>
+      <div className="info-window-body">
+        <RichText text={info.description} />
+      </div>
+    </section>
+  );
+}
+
+// Project description, selected image and its caption.
+function Details({ project, index = 0, onModal, mobile = false }) {
+  const [expanded, setExpanded] = useState(null);
+  const additional = project.modals?.[expanded];
+  const image = project.images?.[index];
   return (
     <div className="details">
       <h2>{project.title}</h2>
-      <p>
-        {description.split(/(<span>[\s\S]*?<\/span>)/g).map((part, i) =>
-          part.startsWith("<span>") ? (
-            <span key={i}>{part.slice(6, -7)}</span>
-          ) : (
-            part
-          )
-        )}
-      </p>
+      {project.dates && <div className="project-dates">{project.dates}</div>}
+      <div className="description">
+        <RichText text={project.description?.trim().replace(/^ +/gm, "")} onModal={(id, trigger) => mobile ? setExpanded(previous => previous === id ? null : id) : onModal(project, id, trigger)} />
+      </div>
+      {mobile && additional && (
+        <section className="inline-info">
+          <h3>{additional.title}</h3>
+          <RichText text={additional.description} onModal={id => setExpanded(id)} />
+        </section>
+      )}
       {image && (
         <figure className="project-figure">
           <Picture image={image} className="large" />
-          {image.caption && (
-            <figcaption className="image-caption">
-              {image.caption}
-            </figcaption>
-          )}
+          {image.caption && <figcaption className="image-caption">{image.caption}</figcaption>}
         </figure>
       )}
     </div>
@@ -92,10 +173,10 @@ function Details({ project, index = 0 }) {
 function Contact() {
   return (
     <footer>
-      <span>{contact.name}</span>
+      <span className="contact-name">{contact.name} <span className="contact-role">○ Communications officer</span></span>
       <a href={`mailto:${contact.email}`}>{contact.email}</a>
-      <a href={`https://${contact.website}`}>{contact.website}</a>
-      <a href="https://www.instagram.com/char__smit/">
+      <a href={`https://${contact.website}`} target="_blank" rel="noopener noreferrer">{contact.website}</a>
+      <a href="https://www.instagram.com/char__smit/" target="_blank" rel="noopener noreferrer">
         {contact.instagram}
       </a>
     </footer>
@@ -103,6 +184,21 @@ function Contact() {
 }
 
 function App() {
+  const [info, setInfo] = useState(null);
+  const triggerRef = useRef(null);
+
+  function openInfo(project, id, trigger) {
+    const content = project.modals?.[id];
+    if (!content) return;
+    triggerRef.current = trigger;
+    setInfo(content);
+  }
+
+  const closeInfo = React.useCallback(() => {
+    setInfo(null);
+    triggerRef.current?.focus();
+  }, []);
+
   const [selection, setSelection] = useState(null);
   const [open, setOpen] = useState(null);
   const [mobileImages, setMobileImages] = useState({});
@@ -114,7 +210,7 @@ function App() {
   function selectImage(projectId, index) {
     setSelection({ id: projectId, index });
     setMobileImages((previous) => ({ ...previous, [projectId]: index }));
-    setOpen(projectId);
+    setOpen(previous => window.innerWidth < 768 && previous === projectId && (mobileImages[projectId] || 0) === index ? null : projectId);
   }
 
   function toggleProject(projectId) {
@@ -130,17 +226,13 @@ function App() {
     <>
       <Filters />
       <main className="layout">
+        <button className="about-plus" type="button" aria-label="About Charlotte Smit" onClick={event => {
+          triggerRef.current = event.currentTarget;
+          setInfo({ ...about, general: true });
+        }} />
         <section className="index" aria-label="Projects">
           {projects.map((project, i) => (
             <article className="project" key={project.id}>
-              <button
-                className="project-name mobile-name"
-                aria-expanded={open === project.id}
-                onClick={() => toggleProject(project.id)}
-              >
-                ({i + 1}) {project.title}
-              </button>
-
               <div className="thumbnails">
                 {project.images.map((image, j) => {
                   const isSelected = selection?.id === project.id && selection.index === j;
@@ -149,7 +241,7 @@ function App() {
                   return (
                     <button
                       key={j}
-                      className={`thumbnail ${isHighlighted ? "active" : ""}`}
+                      className={`thumbnail ${isHighlighted ? "active" : ""} ${open === project.id && (mobileImages[project.id] || 0) === j ? "mobile-selected" : ""}`}
                       aria-label={`View ${project.title}, image ${j + 1}`}
                       aria-pressed={isSelected}
                       onClick={() => selectImage(project.id, j)}
@@ -161,6 +253,14 @@ function App() {
               </div>
 
               <button
+                className={`project-name mobile-name ${open === project.id ? "is-open" : ""}`}
+                aria-expanded={open === project.id}
+                onClick={() => toggleProject(project.id)}
+              >
+                ({i + 1}) {project.title}
+              </button>
+
+              <button
                 className="project-name desktop-name"
                 onClick={() => setSelection({ id: project.id, index: 0 })}
               >
@@ -169,29 +269,30 @@ function App() {
 
               {open === project.id && (
                 <div className="mobile-details">
-                  <Details project={project} index={mobileImages[project.id] || 0} />
+                  <Details mobile onModal={openInfo} project={project} index={mobileImages[project.id] || 0} />
                 </div>
               )}
             </article>
           ))}
 
-          <button className="project-name extra" onClick={selectExtra}>
+          <button className={`project-name extra ${open === "extra" ? "is-open" : ""}`} onClick={selectExtra}>
             (extra)
           </button>
 
           {open === "extra" && (
             <div className="mobile-details">
-              <Details project={extra} />
+              <Details mobile onModal={openInfo} project={extra} />
             </div>
           )}
         </section>
 
         <section className="right" aria-live="polite">
-          <Details project={active} index={selection?.index || 0} />
+          <Details onModal={openInfo} project={active} index={selection?.index || 0} />
         </section>
 
         <Contact />
       </main>
+      {info && <InfoWindow key={info.general ? "about" : info.title} info={info} onClose={closeInfo} />}
     </>
   );
 }
