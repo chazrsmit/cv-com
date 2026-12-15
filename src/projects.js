@@ -207,6 +207,7 @@ export const about = {
   tools: [
     "Adobe Creative Suite",
     "Figma",
+    "Canva",
     "HTML",
     "CSS",
     "JavaScript",
