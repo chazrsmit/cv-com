@@ -17,11 +17,11 @@ export const projects = [
       "additional-info": {
         title: "Key responsibilities",
         description: `• Managed a strategic multichannel editorial calendar for social media, press releases and the website
-                        • Wrote content adapted to each platform and audience: social media, press releases
-                        • Published, administered, and updated the website content on WordPress
-                        • Organised and structured 15 years of visual archives: photos, videos, graphic materials
-                        • Contacted international journalists
-                        • Assisted with the aftermovie production: supported preparation, filming, and visual asset management`,
+• Wrote content adapted to each platform and audience: social media, press releases
+• Published, administered, and updated the website content on WordPress
+• Organised and structured 15 years of visual archives: photos, videos, graphic materials
+• Contacted international journalists
+• Assisted with the aftermovie production: supported preparation, filming, and visual asset management`,
       },
     },
     images: [
