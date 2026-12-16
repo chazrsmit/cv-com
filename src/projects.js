@@ -5,7 +5,7 @@ export const projects = [
     title: "Novas Frequências Festival",
     dates: "October 2025 - January 2026",
     role: "communications associate",
-    skills: ["Content creation", "Archiving", "Photography", "International press relations"],
+    skills: ["content creation", "archiving", "photography", "international press relations"],
     description: `
       After completing an 8 months-long training course in web development, I undertook an internship funded by the [BIJ](https://www.lebij.be/) in an experimental music [festival](https://www.novasfrequencias.com/2025/) in Rio de Janeiro, where I contributed to the overall promotion of the event.
 
@@ -25,12 +25,12 @@ export const projects = [
       },
     },
     images: [
-      { src: "images/novas-frequencias/1.png", alt: "Novas Frequencias Festival 1", caption: "Exhibition opening at PUC (c) Charlotte Smit" },
-      { src: "images/novas-frequencias/2.png", alt: "Novas Frequencias Festival 2", caption: "Exhibition opening at PUC (c) Charlotte Smit" },
-      { src: "images/novas-frequencias/3.JPG", alt: "Novas Frequencias Festival 3", caption: "Novas Frequências 2025 (c) Charlotte Smit" },
-      { src: "images/novas-frequencias/4.JPG", alt: "Novas Frequencias Festival 4", caption: "Novas Frequências 2025 (c) Charlotte Smit" },
-      { src: "images/novas-frequencias/5.png", alt: "Novas Frequencias Festival 5", caption: "Novas Frequências 2025 (c) Charlotte Smit" },
-      { src: "images/novas-frequencias/6.png", alt: "Novas Frequencias Festival 6", caption: "Novas Frequências 2025 (c) Charlotte Smit" },
+      { src: "images/novas-frequencias/1.png", alt: "Novas Frequencias Festival 1", caption: "Exhibition opening at PUC © Charlotte Smit" },
+      { src: "images/novas-frequencias/2.png", alt: "Novas Frequencias Festival 2", caption: "Exhibition opening at PUC © Charlotte Smit" },
+      { src: "images/novas-frequencias/3.JPG", alt: "Novas Frequencias Festival 3", caption: "Novas Frequências 2025 © Charlotte Smit" },
+      { src: "images/novas-frequencias/4.JPG", alt: "Novas Frequencias Festival 4", caption: "Novas Frequências 2025 © Charlotte Smit" },
+      { src: "images/novas-frequencias/5.png", alt: "Novas Frequencias Festival 5", caption: "Novas Frequências 2025 © Charlotte Smit" },
+      { src: "images/novas-frequencias/6.png", alt: "Novas Frequencias Festival 6", caption: "Novas Frequências 2025 © Charlotte Smit" },
     ],
   },
   {
@@ -59,8 +59,8 @@ export const projects = [
     },
     images: [
       { src: "images/nouveaux-disparus/3.jpg", alt: "La Nomad House", caption: "La Nomad House on Place Debrouckère, 2024" },
-      { src: "images/nouveaux-disparus/1.jpg", alt: "Théâtres Nomades 2023", caption: "Théâtres Nomades 2023 (c) Hyou Diep" },
-      { src: "images/nouveaux-disparus/2.jpg", alt: "Théâtres Nomades 2023", caption: "Théâtres Nomades 2023 (c) Hyou Diep"},
+      { src: "images/nouveaux-disparus/1.jpg", alt: "Théâtres Nomades 2023", caption: "Théâtres Nomades 2023 © Hyou Diep" },
+      { src: "images/nouveaux-disparus/2.jpg", alt: "Théâtres Nomades 2023", caption: "Théâtres Nomades 2023 © Hyou Diep"},
       { src: "images/nouveaux-disparus/4.jpg", alt: "La Nomad House", caption: "La Nomad House in Greece, 2024" },
       { src: "images/nouveaux-disparus/5.jpeg", alt: "La Maison des Cultures Nomades", caption: "La Maison des Cultures Nomades" },
       { src: "images/nouveaux-disparus/6.jpg", alt: "Facebook banner for Le Songe", caption: "Event banner for 'Le Songe'" },
@@ -93,8 +93,8 @@ export const projects = [
     images: [
       { src: "images/batard/1.png", alt: "Social media visual for the Dec 2024 closing party", caption: "Social media [video](https://www.instagram.com/p/DCFcYOvtVHe/) I designed for the Dec 2024 closing party" },
       { src: "images/batard/2.webp", alt: "Social media visual for the April 2023 closing party", caption: "Social media [visual](https://www.instagram.com/batardbrussels/p/Cqx--34Nx9y/) I designed for the April 2023 closing party" },
-      { src: "images/batard/3.webp", alt: "Bâtard Festival 2022", caption: "Bâtard Festival 2022 (c) Alex Cepile" },
-      { src: "images/batard/4.jpg", alt: "Bâtard Festival 2024", caption: "Bâtard Festival 2024 (c) Alex Cepile" },
+      { src: "images/batard/3.webp", alt: "Bâtard Festival 2022", caption: "Bâtard Festival 2022 © Alex Cepile" },
+      { src: "images/batard/4.jpg", alt: "Bâtard Festival 2024", caption: "Bâtard Festival 2024 © Alex Cepile" },
       { src: "images/batard/5.webp", alt: "Social media visual for the April 2023 edition", caption: "Social media [visual](https://www.instagram.com/p/CqakxzzNOP0/) for the April 2023 edition"},
       { src: "images/batard/6.jpg", alt: "Homepage of the 2021 online edition", caption: "Homepage of the online 2021 edition designed by Sina Seife" },
     ],
@@ -120,12 +120,12 @@ export const projects = [
       },
     },
     images: [
-      { src: "images/nothing-wrong/1.webp", alt: "Visual for the Grief edition", caption: "Social media visual for the 'Grief' edition (c) Yema Visuals" },
-      { src: "images/nothing-wrong/2.png", alt: "Panel during the Fear edition", caption: "(c) Alex Cepile" },
-      { src: "images/nothing-wrong/3.png", alt: "(c) Alex Cepile", caption: "(c) Alex Cepile" },
-      { src: "images/nothing-wrong/4.webp", alt: "Visual for the Joy edition", caption: "Social media visual for the 'Joy' edition (c) Yema Visuals" },
-      { src: "images/nothing-wrong/5.png", alt: "(c) Alex Cepile", caption: "(c) Alex Cepile" },
-      { src: "images/nothing-wrong/6.png", alt: "Teaser for the closing party (c) Alex Cepile", caption: "(c) Alex Cepile" },
+      { src: "images/nothing-wrong/1.webp", alt: "Visual for the Grief edition", caption: "Social media visual for the 'Grief' edition © Yema Visuals" },
+      { src: "images/nothing-wrong/2.png", alt: "Panel during the Fear edition", caption: "© Alex Cepile" },
+      { src: "images/nothing-wrong/3.png", alt: "© Alex Cepile", caption: "© Alex Cepile" },
+      { src: "images/nothing-wrong/4.webp", alt: "Visual for the Joy edition", caption: "Social media visual for the 'Joy' edition © Yema Visuals" },
+      { src: "images/nothing-wrong/5.png", alt: "© Alex Cepile", caption: "© Alex Cepile" },
+      { src: "images/nothing-wrong/6.png", alt: "Teaser for the closing party © Alex Cepile", caption: "© Alex Cepile" },
     ],
   },
     {
@@ -210,6 +210,7 @@ export const about = {
     "Adobe Creative Suite",
     "Figma",
     "Canva",
+    "Cavalry",
     "HTML",
     "CSS",
     "JavaScript",
