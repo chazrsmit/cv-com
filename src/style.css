@@ -19,7 +19,7 @@
 
 
 /* ========================================
-   VARIABLES
+   VARIABLES / TOKENS
 ======================================== */
 
 :root {
@@ -192,8 +192,13 @@ a:focus-visible {
 }
 
 .extra {
-  /* margin-top: 5px; */
-  margin-top: 2dvh;
+  @media(max-width: 767px) {
+    margin-top: 0.1dvh;
+  }
+  @media(min-width: 767px) {
+    margin-top: 2dvh;
+    /* 5px */
+  }
 }
 
 
