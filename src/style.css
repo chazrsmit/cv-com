@@ -722,7 +722,7 @@ footer {
 
   .about-plus {
     position: fixed;
-    background: var(--paper);
+    background: transparent;
   }
 
 
