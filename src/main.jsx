@@ -47,12 +47,26 @@ function Filters() {
 }
 
 
-function Picture({ image, className = "" }) {
+
+function Picture({ image, className = "", isThumbnail = false }) {
+  const fullPath = image.src
+    .replace(/^\/+/, "")
+    .replace(/\.(png|jpe?g)$/i, ".webp");
+
+  const thumbnailPath = fullPath.replace(
+    /([^/]+)$/,
+    "thumbnails/$1"
+  );
+
+  const src = isThumbnail ? thumbnailPath : fullPath;
+
   return (
     <img
       className={`picture ${className}`}
-      src={import.meta.env.BASE_URL + image.src.replace(/^\/+/, "")}
+      src={import.meta.env.BASE_URL + src}
       alt={image.alt || ""}
+      loading="eager"
+      decoding="async"
     />
   );
 }
@@ -321,7 +335,7 @@ function App() {
                       aria-pressed={isSelected}
                       onClick={() => selectImage(project.id, j)}
                     >
-                      <Picture image={image} />
+                      <Picture image={image} isThumbnail />
                     </button>
                   );
                 })}
