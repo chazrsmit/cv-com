@@ -686,7 +686,7 @@ footer {
 
   .mobile-details {
     display: block;
-    padding-top: 18px;
+    /* padding-top: 18px; */
   }
 
   .mobile-details .details h2 {
@@ -771,4 +771,10 @@ footer {
   color: var(--ink);
   -webkit-text-stroke: 0;
   font-weight: 400;
+}
+
+@media (max-width: 767px) {
+  .extra + .mobile-details {
+    margin-top: -30px;
+  }
 }

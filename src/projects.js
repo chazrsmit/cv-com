@@ -105,7 +105,7 @@ export const projects = [
     dates: "Mars - June 2023",
     role: "communications officer",
     skills: ["social media management", "email marketing", "advertising campaigns", "content creation"],
-    description: `I coordinated the promotion of the 'Grief' and 'Joy' editions of this four-part [event series](https://www.instagram.com/tinwwp/) focusing on mental health. It explored the intersection of the arts, the socio-cultural sector and mental health issues through the organisation of panels, performances, concerts, dinners and parties. I collaborated with partner Kaai Theater on the press relations aspects for both events. 
+    description: `I coordinated the promotion of the 'Grief' and 'Joy' editions of this four-part [event series](https://www.instagram.com/tinwwp/) focusing on mental health. It explored the intersection of the arts, the socio-cultural sector and mental health issues through the organisation of panels, performances, concerts, dinners and parties. I collaborated with partner Kaaitheater on the press relations aspects for both events. 
 
       [Key responsibilities](modal:additional-info) (+)
     `,
